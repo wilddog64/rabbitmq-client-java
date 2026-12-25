@@ -11,6 +11,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   dependency removed; `Configure Vault` step now configures the Vault service container via its
   HTTP API using `curl`. Vault service image pinned from `latest` to `1.15.6`.
 
+## [1.1.1] - 2026-12-25
+
+### Security
+- Updated to Spring Cloud 2025.1.6 (Vault 5.0.5), so consumers get `spring-cloud-context` 5.0.6
+  in place of 5.0.2 (CVE-2026-59284).
+
 ## [1.1.0] - 2026-10-08
 
 ### Changed
